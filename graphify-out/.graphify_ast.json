@@ -1,0 +1,1426 @@
+{
+  "nodes": [
+    {
+      "id": "api_context_trpccontext",
+      "label": "TrpcContext",
+      "file_type": "code",
+      "source_file": "api/context.ts",
+      "source_location": "L5",
+      "_origin": "ast"
+    },
+    {
+      "id": "api_context_createcontext",
+      "label": "createContext",
+      "file_type": "code",
+      "source_file": "api/context.ts",
+      "source_location": "L11",
+      "_origin": "ast"
+    },
+    {
+      "id": "kimi_auth_authenticaterequest",
+      "label": "authenticateRequest",
+      "file_type": "code",
+      "source_file": "api/kimi/auth.ts",
+      "source_location": "L56",
+      "_origin": "ast"
+    },
+    {
+      "id": "kimi_auth_createoauthcallbackhandler",
+      "label": "createOAuthCallbackHandler",
+      "file_type": "code",
+      "source_file": "api/kimi/auth.ts",
+      "source_location": "L74",
+      "_origin": "ast"
+    },
+    {
+      "id": "kimi_session_signsessiontoken",
+      "label": "signSessionToken",
+      "file_type": "code",
+      "source_file": "api/kimi/session.ts",
+      "source_location": "L7",
+      "_origin": "ast"
+    },
+    {
+      "id": "kimi_session_verifysessiontoken",
+      "label": "verifySessionToken",
+      "file_type": "code",
+      "source_file": "api/kimi/session.ts",
+      "source_location": "L18",
+      "_origin": "ast"
+    },
+    {
+      "id": "kimi_types_tokenresponse",
+      "label": "TokenResponse",
+      "file_type": "code",
+      "source_file": "api/kimi/types.ts",
+      "source_location": "L1",
+      "_origin": "ast"
+    },
+    {
+      "id": "kimi_types_sessionpayload",
+      "label": "SessionPayload",
+      "file_type": "code",
+      "source_file": "api/kimi/types.ts",
+      "source_location": "L9",
+      "_origin": "ast"
+    },
+    {
+      "id": "kimi_types_userprofile",
+      "label": "UserProfile",
+      "file_type": "code",
+      "source_file": "api/kimi/types.ts",
+      "source_location": "L14",
+      "_origin": "ast"
+    },
+    {
+      "id": "lib_cookies_getsessioncookieoptions",
+      "label": "getSessionCookieOptions",
+      "file_type": "code",
+      "source_file": "api/lib/cookies.ts",
+      "source_location": "L8",
+      "_origin": "ast"
+    },
+    {
+      "id": "lib_http_httpclient",
+      "label": "HttpClient",
+      "file_type": "code",
+      "source_file": "api/lib/http.ts",
+      "source_location": "L7",
+      "_origin": "ast"
+    },
+    {
+      "id": "lib_vite_servestaticfiles",
+      "label": "serveStaticFiles",
+      "file_type": "code",
+      "source_file": "api/lib/vite.ts",
+      "source_location": "L9",
+      "_origin": "ast"
+    },
+    {
+      "id": "queries_connection_getdb",
+      "label": "getDb",
+      "file_type": "code",
+      "source_file": "api/queries/connection.ts",
+      "source_location": "L10",
+      "_origin": "ast"
+    },
+    {
+      "id": "queries_menu_findallmenuitems",
+      "label": "findAllMenuItems",
+      "file_type": "code",
+      "source_file": "api/queries/menu.ts",
+      "source_location": "L5",
+      "_origin": "ast"
+    },
+    {
+      "id": "queries_menu_findmenuitembyid",
+      "label": "findMenuItemById",
+      "file_type": "code",
+      "source_file": "api/queries/menu.ts",
+      "source_location": "L13",
+      "_origin": "ast"
+    },
+    {
+      "id": "queries_messages_findallmessages",
+      "label": "findAllMessages",
+      "file_type": "code",
+      "source_file": "api/queries/messages.ts",
+      "source_location": "L5",
+      "_origin": "ast"
+    },
+    {
+      "id": "queries_messages_countmessages",
+      "label": "countMessages",
+      "file_type": "code",
+      "source_file": "api/queries/messages.ts",
+      "source_location": "L10",
+      "_origin": "ast"
+    },
+    {
+      "id": "queries_messages_countmessagestoday",
+      "label": "countMessagesToday",
+      "file_type": "code",
+      "source_file": "api/queries/messages.ts",
+      "source_location": "L16",
+      "_origin": "ast"
+    },
+    {
+      "id": "queries_messages_countmessagesthisweek",
+      "label": "countMessagesThisWeek",
+      "file_type": "code",
+      "source_file": "api/queries/messages.ts",
+      "source_location": "L24",
+      "_origin": "ast"
+    },
+    {
+      "id": "queries_messages_createmessage",
+      "label": "createMessage",
+      "file_type": "code",
+      "source_file": "api/queries/messages.ts",
+      "source_location": "L32",
+      "_origin": "ast"
+    },
+    {
+      "id": "queries_messages_deletemessage",
+      "label": "deleteMessage",
+      "file_type": "code",
+      "source_file": "api/queries/messages.ts",
+      "source_location": "L38",
+      "_origin": "ast"
+    },
+    {
+      "id": "queries_todos_findtodosbyuser",
+      "label": "findTodosByUser",
+      "file_type": "code",
+      "source_file": "api/queries/todos.ts",
+      "source_location": "L5",
+      "_origin": "ast"
+    },
+    {
+      "id": "queries_todos_findpendingtodosbyuser",
+      "label": "findPendingTodosByUser",
+      "file_type": "code",
+      "source_file": "api/queries/todos.ts",
+      "source_location": "L13",
+      "_origin": "ast"
+    },
+    {
+      "id": "queries_todos_findtodobyid",
+      "label": "findTodoById",
+      "file_type": "code",
+      "source_file": "api/queries/todos.ts",
+      "source_location": "L21",
+      "_origin": "ast"
+    },
+    {
+      "id": "queries_todos_createtodo",
+      "label": "createTodo",
+      "file_type": "code",
+      "source_file": "api/queries/todos.ts",
+      "source_location": "L32",
+      "_origin": "ast"
+    },
+    {
+      "id": "queries_todos_deletetodo",
+      "label": "deleteTodo",
+      "file_type": "code",
+      "source_file": "api/queries/todos.ts",
+      "source_location": "L44",
+      "_origin": "ast"
+    },
+    {
+      "id": "queries_todos_completetodo",
+      "label": "completeTodo",
+      "file_type": "code",
+      "source_file": "api/queries/todos.ts",
+      "source_location": "L50",
+      "_origin": "ast"
+    },
+    {
+      "id": "queries_todos_uncompletetodo",
+      "label": "uncompleteTodo",
+      "file_type": "code",
+      "source_file": "api/queries/todos.ts",
+      "source_location": "L57",
+      "_origin": "ast"
+    },
+    {
+      "id": "queries_users_finduserbyunionid",
+      "label": "findUserByUnionId",
+      "file_type": "code",
+      "source_file": "api/queries/users.ts",
+      "source_location": "L7",
+      "_origin": "ast"
+    },
+    {
+      "id": "queries_users_upsertuser",
+      "label": "upsertUser",
+      "file_type": "code",
+      "source_file": "api/queries/users.ts",
+      "source_location": "L16",
+      "_origin": "ast"
+    },
+    {
+      "id": "api_router_approuter",
+      "label": "AppRouter",
+      "file_type": "code",
+      "source_file": "api/router.ts",
+      "source_location": "L13",
+      "_origin": "ast"
+    },
+    {
+      "id": "db_schema_user",
+      "label": "User",
+      "file_type": "code",
+      "source_file": "db/schema.ts",
+      "source_location": "L26",
+      "_origin": "ast"
+    },
+    {
+      "id": "db_schema_insertuser",
+      "label": "InsertUser",
+      "file_type": "code",
+      "source_file": "db/schema.ts",
+      "source_location": "L27",
+      "_origin": "ast"
+    },
+    {
+      "id": "db_schema_menuitem",
+      "label": "MenuItem",
+      "file_type": "code",
+      "source_file": "db/schema.ts",
+      "source_location": "L39",
+      "_origin": "ast"
+    },
+    {
+      "id": "db_schema_insertmenuitem",
+      "label": "InsertMenuItem",
+      "file_type": "code",
+      "source_file": "db/schema.ts",
+      "source_location": "L40",
+      "_origin": "ast"
+    },
+    {
+      "id": "db_schema_message",
+      "label": "Message",
+      "file_type": "code",
+      "source_file": "db/schema.ts",
+      "source_location": "L50",
+      "_origin": "ast"
+    },
+    {
+      "id": "db_schema_insertmessage",
+      "label": "InsertMessage",
+      "file_type": "code",
+      "source_file": "db/schema.ts",
+      "source_location": "L51",
+      "_origin": "ast"
+    },
+    {
+      "id": "src_app_app",
+      "label": "App",
+      "file_type": "code",
+      "source_file": "src/App.tsx",
+      "source_location": "L10",
+      "_origin": "ast"
+    },
+    {
+      "id": "components_authlayout_authlayout",
+      "label": "AuthLayout",
+      "file_type": "code",
+      "source_file": "src/components/AuthLayout.tsx",
+      "source_location": "L40",
+      "_origin": "ast"
+    },
+    {
+      "id": "components_authlayoutskeleton_authlayoutskeleton",
+      "label": "AuthLayoutSkeleton",
+      "file_type": "code",
+      "source_file": "src/components/AuthLayoutSkeleton.tsx",
+      "source_location": "L3",
+      "_origin": "ast"
+    },
+    {
+      "id": "ui_chart_chartconfig",
+      "label": "ChartConfig",
+      "file_type": "code",
+      "source_file": "src/components/ui/chart.tsx",
+      "source_location": "L11",
+      "_origin": "ast"
+    },
+    {
+      "id": "hooks_use_mobile_useismobile",
+      "label": "useIsMobile",
+      "file_type": "code",
+      "source_file": "src/hooks/use-mobile.ts",
+      "source_location": "L5",
+      "_origin": "ast"
+    },
+    {
+      "id": "hooks_useauth_useauth",
+      "label": "useAuth",
+      "file_type": "code",
+      "source_file": "src/hooks/useAuth.ts",
+      "source_location": "L11",
+      "_origin": "ast"
+    },
+    {
+      "id": "lib_utils_cn",
+      "label": "cn",
+      "file_type": "code",
+      "source_file": "src/lib/utils.ts",
+      "source_location": "L4",
+      "_origin": "ast"
+    },
+    {
+      "id": "pages_home_home",
+      "label": "Home",
+      "file_type": "code",
+      "source_file": "src/pages/Home.tsx",
+      "source_location": "L7",
+      "_origin": "ast"
+    },
+    {
+      "id": "pages_login_login",
+      "label": "Login",
+      "file_type": "code",
+      "source_file": "src/pages/Login.tsx",
+      "source_location": "L20",
+      "_origin": "ast"
+    },
+    {
+      "id": "pages_notfound_notfound",
+      "label": "NotFound",
+      "file_type": "code",
+      "source_file": "src/pages/NotFound.tsx",
+      "source_location": "L4",
+      "_origin": "ast"
+    },
+    {
+      "id": "providers_trpc_trpcprovider",
+      "label": "TRPCProvider",
+      "file_type": "code",
+      "source_file": "src/providers/trpc.tsx",
+      "source_location": "L26",
+      "_origin": "ast"
+    },
+    {
+      "id": "sections_about_about",
+      "label": "About",
+      "file_type": "code",
+      "source_file": "src/sections/About.tsx",
+      "source_location": "L7",
+      "_origin": "ast"
+    },
+    {
+      "id": "sections_ambiance_ambiance",
+      "label": "Ambiance",
+      "file_type": "code",
+      "source_file": "src/sections/Ambiance.tsx",
+      "source_location": "L13",
+      "_origin": "ast"
+    },
+    {
+      "id": "sections_footer_footer",
+      "label": "Footer",
+      "file_type": "code",
+      "source_file": "src/sections/Footer.tsx",
+      "source_location": "L3",
+      "_origin": "ast"
+    }
+  ],
+  "edges": [
+    {
+      "source": "contracts_types",
+      "target": "db_schema",
+      "relation": "re_exports",
+      "context": "export",
+      "confidence": "EXTRACTED",
+      "source_file": "contracts/types.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "contracts_types",
+      "target": "contracts_errors",
+      "relation": "re_exports",
+      "context": "export",
+      "confidence": "EXTRACTED",
+      "source_file": "contracts/types.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "api_auth_router",
+      "target": "lib_cookies_getsessioncookieoptions",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "api/auth-router.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "api_boot",
+      "target": "api_context_createcontext",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "api/boot.ts",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "api_boot",
+      "target": "kimi_auth_createoauthcallbackhandler",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "api/boot.ts",
+      "source_location": "L8",
+      "weight": 1.0
+    },
+    {
+      "source": "api_context",
+      "target": "db_schema_user",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "api/context.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "api_context",
+      "target": "kimi_auth_authenticaterequest",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "api/context.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "kimi_auth",
+      "target": "lib_cookies_getsessioncookieoptions",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "api/kimi/auth.ts",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "kimi_auth",
+      "target": "kimi_session_signsessiontoken",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "api/kimi/auth.ts",
+      "source_location": "L9",
+      "weight": 1.0
+    },
+    {
+      "source": "kimi_auth",
+      "target": "kimi_session_verifysessiontoken",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "api/kimi/auth.ts",
+      "source_location": "L9",
+      "weight": 1.0
+    },
+    {
+      "source": "kimi_auth",
+      "target": "queries_users_finduserbyunionid",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "api/kimi/auth.ts",
+      "source_location": "L11",
+      "weight": 1.0
+    },
+    {
+      "source": "kimi_auth",
+      "target": "queries_users_upsertuser",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "api/kimi/auth.ts",
+      "source_location": "L11",
+      "weight": 1.0
+    },
+    {
+      "source": "kimi_auth",
+      "target": "kimi_types_tokenresponse",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "api/kimi/auth.ts",
+      "source_location": "L12",
+      "weight": 1.0
+    },
+    {
+      "source": "kimi_platform",
+      "target": "kimi_types_userprofile",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "api/kimi/platform.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "kimi_session",
+      "target": "kimi_types_sessionpayload",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "api/kimi/session.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "api_menu_router",
+      "target": "queries_menu_findallmenuitems",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "api/menu-router.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "api_menu_router",
+      "target": "queries_menu_findmenuitembyid",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "api/menu-router.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "api_message_router",
+      "target": "queries_messages_findallmessages",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "api/message-router.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "api_message_router",
+      "target": "queries_messages_createmessage",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "api/message-router.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "api_message_router",
+      "target": "queries_messages_deletemessage",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "api/message-router.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "api_message_router",
+      "target": "queries_messages_countmessages",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "api/message-router.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "api_message_router",
+      "target": "queries_messages_countmessagestoday",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "api/message-router.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "api_message_router",
+      "target": "queries_messages_countmessagesthisweek",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "api/message-router.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "api_middleware",
+      "target": "api_context_trpccontext",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "api/middleware.ts",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "queries_menu",
+      "target": "queries_connection_getdb",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "api/queries/menu.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "queries_messages",
+      "target": "queries_connection_getdb",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "api/queries/messages.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "queries_todos",
+      "target": "queries_connection_getdb",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "api/queries/todos.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "queries_users",
+      "target": "db_schema_insertuser",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "api/queries/users.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "queries_users",
+      "target": "queries_connection_getdb",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "api/queries/users.ts",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "api_todo_router",
+      "target": "queries_todos_findtodosbyuser",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "api/todo-router.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "api_todo_router",
+      "target": "queries_todos_createtodo",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "api/todo-router.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "api_todo_router",
+      "target": "queries_todos_deletetodo",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "api/todo-router.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "api_todo_router",
+      "target": "queries_todos_completetodo",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "api/todo-router.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "api_todo_router",
+      "target": "queries_todos_uncompletetodo",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "api/todo-router.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "db_seed",
+      "target": "queries_connection_getdb",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "db/seed.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "src_app",
+      "target": "pages_home_home",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/App.tsx",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "src_app",
+      "target": "pages_notfound_notfound",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/App.tsx",
+      "source_location": "L8",
+      "weight": 1.0
+    },
+    {
+      "source": "components_authlayout",
+      "target": "hooks_useauth_useauth",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/AuthLayout.tsx",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "components_authlayout",
+      "target": "hooks_use_mobile_useismobile",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/AuthLayout.tsx",
+      "source_location": "L23",
+      "weight": 1.0
+    },
+    {
+      "source": "components_authlayout",
+      "target": "components_authlayoutskeleton_authlayoutskeleton",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/AuthLayout.tsx",
+      "source_location": "L27",
+      "weight": 1.0
+    },
+    {
+      "source": "components_navbar",
+      "target": "hooks_useauth_useauth",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/Navbar.tsx",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "ui_accordion",
+      "target": "lib_utils_cn",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/ui/accordion.tsx",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "ui_alert_dialog",
+      "target": "lib_utils_cn",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/ui/alert-dialog.tsx",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "ui_alert",
+      "target": "lib_utils_cn",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/ui/alert.tsx",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "ui_avatar",
+      "target": "lib_utils_cn",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/ui/avatar.tsx",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "ui_badge",
+      "target": "lib_utils_cn",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/ui/badge.tsx",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "ui_breadcrumb",
+      "target": "lib_utils_cn",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/ui/breadcrumb.tsx",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "ui_button_group",
+      "target": "lib_utils_cn",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/ui/button-group.tsx",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "ui_button",
+      "target": "lib_utils_cn",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/ui/button.tsx",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "ui_calendar",
+      "target": "lib_utils_cn",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/ui/calendar.tsx",
+      "source_location": "L15",
+      "weight": 1.0
+    },
+    {
+      "source": "ui_card",
+      "target": "lib_utils_cn",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/ui/card.tsx",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "ui_carousel",
+      "target": "lib_utils_cn",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/ui/carousel.tsx",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "ui_chart",
+      "target": "lib_utils_cn",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/ui/chart.tsx",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "ui_checkbox",
+      "target": "lib_utils_cn",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/ui/checkbox.tsx",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "ui_command",
+      "target": "lib_utils_cn",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/ui/command.tsx",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "ui_context_menu",
+      "target": "lib_utils_cn",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/ui/context-menu.tsx",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "ui_dialog",
+      "target": "lib_utils_cn",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/ui/dialog.tsx",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "ui_drawer",
+      "target": "lib_utils_cn",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/ui/drawer.tsx",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "ui_dropdown_menu",
+      "target": "lib_utils_cn",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/ui/dropdown-menu.tsx",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "ui_empty",
+      "target": "lib_utils_cn",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/ui/empty.tsx",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "ui_field",
+      "target": "lib_utils_cn",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/ui/field.tsx",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "ui_form",
+      "target": "lib_utils_cn",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/ui/form.tsx",
+      "source_location": "L16",
+      "weight": 1.0
+    },
+    {
+      "source": "ui_hover_card",
+      "target": "lib_utils_cn",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/ui/hover-card.tsx",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "ui_input_group",
+      "target": "lib_utils_cn",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/ui/input-group.tsx",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "ui_input_otp",
+      "target": "lib_utils_cn",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/ui/input-otp.tsx",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "ui_input",
+      "target": "lib_utils_cn",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/ui/input.tsx",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "ui_item",
+      "target": "lib_utils_cn",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/ui/item.tsx",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "ui_kbd",
+      "target": "lib_utils_cn",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/ui/kbd.tsx",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "ui_label",
+      "target": "lib_utils_cn",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/ui/label.tsx",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "ui_menubar",
+      "target": "lib_utils_cn",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/ui/menubar.tsx",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "ui_navigation_menu",
+      "target": "lib_utils_cn",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/ui/navigation-menu.tsx",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "ui_pagination",
+      "target": "lib_utils_cn",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/ui/pagination.tsx",
+      "source_location": "L8",
+      "weight": 1.0
+    },
+    {
+      "source": "ui_popover",
+      "target": "lib_utils_cn",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/ui/popover.tsx",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "ui_progress",
+      "target": "lib_utils_cn",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/ui/progress.tsx",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "ui_radio_group",
+      "target": "lib_utils_cn",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/ui/radio-group.tsx",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "ui_resizable",
+      "target": "lib_utils_cn",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/ui/resizable.tsx",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "ui_scroll_area",
+      "target": "lib_utils_cn",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/ui/scroll-area.tsx",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "ui_select",
+      "target": "lib_utils_cn",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/ui/select.tsx",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "ui_separator",
+      "target": "lib_utils_cn",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/ui/separator.tsx",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "ui_sheet",
+      "target": "lib_utils_cn",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/ui/sheet.tsx",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "ui_sidebar",
+      "target": "hooks_use_mobile_useismobile",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/ui/sidebar.tsx",
+      "source_location": "L8",
+      "weight": 1.0
+    },
+    {
+      "source": "ui_sidebar",
+      "target": "lib_utils_cn",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/ui/sidebar.tsx",
+      "source_location": "L9",
+      "weight": 1.0
+    },
+    {
+      "source": "ui_skeleton",
+      "target": "lib_utils_cn",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/ui/skeleton.tsx",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "ui_slider",
+      "target": "lib_utils_cn",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/ui/slider.tsx",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "ui_spinner",
+      "target": "lib_utils_cn",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/ui/spinner.tsx",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "ui_switch",
+      "target": "lib_utils_cn",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/ui/switch.tsx",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "ui_table",
+      "target": "lib_utils_cn",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/ui/table.tsx",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "ui_tabs",
+      "target": "lib_utils_cn",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/ui/tabs.tsx",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "ui_textarea",
+      "target": "lib_utils_cn",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/ui/textarea.tsx",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "ui_toggle_group",
+      "target": "lib_utils_cn",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/ui/toggle-group.tsx",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "ui_toggle",
+      "target": "lib_utils_cn",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/ui/toggle.tsx",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "ui_tooltip",
+      "target": "lib_utils_cn",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/ui/tooltip.tsx",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "src_main",
+      "target": "providers_trpc_trpcprovider",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/main.tsx",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "src_main",
+      "target": "src_app_app",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/main.tsx",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "pages_admin",
+      "target": "hooks_useauth_useauth",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/pages/Admin.tsx",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "pages_home",
+      "target": "sections_about_about",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/pages/Home.tsx",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "pages_home",
+      "target": "sections_ambiance_ambiance",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/pages/Home.tsx",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "pages_home",
+      "target": "sections_footer_footer",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/pages/Home.tsx",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "providers_trpc",
+      "target": "api_router_approuter",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/providers/trpc.tsx",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "db_seed_seed",
+      "target": "queries_connection_getdb",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "db/seed.ts",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "ui_input_otp_inputotp",
+      "target": "lib_utils_cn",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/ui/input-otp.tsx",
+      "source_location": "L21",
+      "weight": 1.0
+    }
+  ],
+  "input_tokens": 0,
+  "output_tokens": 0
+}

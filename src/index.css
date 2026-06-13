@@ -1,0 +1,106 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Playfair+Display:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 24 24% 8%;
+    --foreground: 33 33% 88%;
+    --card: 24 20% 12%;
+    --card-foreground: 33 33% 88%;
+    --popover: 24 20% 12%;
+    --popover-foreground: 33 33% 88%;
+    --primary: 28 43% 60%;
+    --primary-foreground: 24 24% 8%;
+    --secondary: 24 20% 18%;
+    --secondary-foreground: 33 33% 88%;
+    --muted: 24 15% 22%;
+    --muted-foreground: 28 15% 55%;
+    --accent: 28 43% 60%;
+    --accent-foreground: 24 24% 8%;
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 24 18% 20%;
+    --input: 24 18% 20%;
+    --ring: 28 43% 60%;
+    --radius: 0.5rem;
+
+    /* Kerefa custom colors */
+    --kerefa-bg: #1A1410;
+    --kerefa-cream: #F5E6D0;
+    --kerefa-taupe: #B8A898;
+    --kerefa-accent: #C8956C;
+    --kerefa-accent-hover: #D4A77A;
+    --kerefa-accent-muted: #8B6F4E;
+    --kerefa-card: #252019;
+    --kerefa-card-border: #3D3228;
+    --kerefa-divider: rgba(200, 149, 108, 0.2);
+  }
+
+  * { @apply border-border; }
+
+  body {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'SF Pro Display', sans-serif;
+    background-color: var(--kerefa-bg);
+    color: var(--kerefa-cream);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Playfair Display', Georgia, serif;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
+@layer components {
+  .kerefa-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 clamp(24px, 5vw, 80px);
+  }
+
+  .kerefa-section {
+    padding: clamp(80px, 10vh, 140px) 0;
+  }
+
+  .kerefa-label {
+    font-family: 'Inter', sans-serif;
+    font-size: 0.75rem;
+    font-weight: 500;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    color: var(--kerefa-accent);
+  }
+
+  .kerefa-title {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(2rem, 4vw, 3.5rem);
+    font-weight: 600;
+    color: var(--kerefa-cream);
+    line-height: 1.2;
+  }
+
+  .kerefa-body {
+    font-family: 'Inter', sans-serif;
+    font-size: 1rem;
+    font-weight: 400;
+    line-height: 1.7;
+    color: var(--kerefa-taupe);
+  }
+}
+
+@layer utilities {
+  .font-display {
+    font-family: 'Playfair Display', Georgia, serif;
+  }
+
+  .font-mono-kerefa {
+    font-family: 'JetBrains Mono', monospace;
+  }
+}
